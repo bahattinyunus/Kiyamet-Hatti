@@ -89,7 +89,7 @@ Bir antenin rezonansa girmesi için boyu, kullandığı frekansın dalga boyu ($
 
 ---
 
-## � BÖLÜM 2: DİJİTAL MODLAR VE PROTOKOLLER
+## • BÖLÜM 2: DİJİTAL MODLAR VE PROTOKOLLER
 
 ### 2.1 DMR (Digital Mobile Radio)
 ETSI TS 102 361 standardına dayalı dijital ses ve veri protokolü.
@@ -121,7 +121,7 @@ Bu depo, veri bütünlüğünü sağlamak için **SHA-256** (Secure Hash Algorit
 
 ---
 
-## �️ BÖLÜM 3: UZAY VE UYDU HABERLEŞMESİ (SATCOM)
+## •️ BÖLÜM 3: UZAY VE UYDU HABERLEŞMESİ (SATCOM)
 
 ### 3.1 Doppler Efekti
 Uydu size doğru gelirken frekans artar, uzaklaşırken azalır (Tren sesi gibi).
